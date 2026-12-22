@@ -7,6 +7,13 @@ chips the BeOS kernel expects.
 On 22 December 2026 it booted to the desktop on a real PowerBook 1400cs/133 with 48 MB RAM, from a CompactFlash
 card, with network and sound.
 
+<p>
+<img src="photos/powerbook-1400-beos-about.jpg" width="330" alt="PowerBook 1400cs/133 running BeOS R5.0.3 with the About BeOS window open">
+<img src="photos/powerbook-1400-beos-glteapot.jpg" width="430" alt="GLTeapot at 4.5 frames per second next to Pulse on the PowerBook 1400">
+</p>
+
+The line of numbers at the bottom of the screen is a debug display of an early kernel; it is off by default.
+
 **There is no BeOS in this repository.** It contains only our own code and instructions. You need your own copy of
 BeOS R5 Pro for PowerPC; the build script patches that copy on your computer. Please don't ask for BeOS files or
 prebuilt kernels: a built kernel contains Be's code and may not be passed on.
@@ -113,6 +120,7 @@ For the network, use the entry "NE2000 compatible PCI (1)" with a fixed address 
 | `tools/` | kernel builder, BFS reader, disk patcher, installers, PEF disassembler |
 | `emulator/` | a 3C574 model for MAME, on top of the PowerBook 1400 driver in netbsd-pb1400 |
 | `docs/PORTING.md` | technical notes |
+| `photos/` | the real machine running BeOS |
 
 ## Credits
 
