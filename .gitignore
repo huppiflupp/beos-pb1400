@@ -1,0 +1,15 @@
+build/
+backup/
+ppc/
+__pycache__/
+# never commit anything from BeOS or a Mac ROM
+*.elf
+*.bin
+*.hd
+*.iso
+*.img
+*.rom
+*.xMAP
+kernel_mac*
+font.h
+palette.h

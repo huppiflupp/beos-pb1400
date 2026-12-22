@@ -1,0 +1,20 @@
+diff --git a/src/mame/apple/pb_trex.cpp b/src/mame/apple/pb_trex.cpp
+index b3263c17..935e0c29 100644
+--- a/src/mame/apple/pb_trex.cpp
++++ b/src/mame/apple/pb_trex.cpp
+@@ -22,6 +22,7 @@
+ 
+ #include "bus/pccard/ne2000pcc.h"
+ #include "bus/pccard/pb_cfcard.h"
++#include "el574.h"
+ 
+ #define VERBOSE 1
+ // Runtime register protocol: PB_TREX_LOG=1 (via emu/start.sh: PB_ENV="PB_TREX_LOG=1")
+@@ -41,6 +42,7 @@ DEFINE_DEVICE_TYPE(PB_TREX, pb_trex_device, "pb_trex", "Apple TREX PCMCIA contro
+ static void pb_pccards(device_slot_interface &device)
+ {
+ 	device.option_add("ne2000", PCCARD_NE2000);
++	device.option_add("3c574", PCCARD_EL574);
+ 	device.option_add("cf", PCCARD_PB_CF);        // CompactFlash in PCMCIA adapter
+ }
+ 
