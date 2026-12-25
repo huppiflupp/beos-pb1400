@@ -122,6 +122,19 @@ For the network, use the entry "NE2000 compatible PCI (1)" with a fixed address 
 | `docs/PORTING.md` | technical notes |
 | `photos/` | the real machine running BeOS |
 
+## The PowerBook 1400 projects
+
+| Repository | What it is |
+|---|---|
+| [bootmenu-pb1400](https://github.com/huppiflupp/bootmenu-pb1400) | graphical boot menu that starts all of them |
+| [netbsd-pb1400](https://github.com/huppiflupp/netbsd-pb1400) | NetBSD, and the MAME driver for the PowerBook 1400 |
+| **beos-pb1400** (this one) | BeOS R5 |
+| [rhapsody-pb1400](https://github.com/huppiflupp/rhapsody-pb1400) | Apple Rhapsody DR2 |
+| [winnt-pb1400](https://github.com/huppiflupp/winnt-pb1400) | Windows NT 4.0 |
+| [aros-pb1400](https://github.com/huppiflupp/aros-pb1400) | AROS |
+| [os2-pb1400](https://github.com/huppiflupp/os2-pb1400) | OS/2 Warp (PowerPC Edition) |
+| [adb-pico](https://github.com/huppiflupp/adb-pico) | Raspberry Pi Pico as an ADB keyboard, for remote control |
+
 ## Credits
 
 The code was written by Claude (Anthropic's AI), working with the owner of the PowerBook, who tested it on the real
